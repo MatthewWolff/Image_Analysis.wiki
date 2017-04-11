@@ -1,9 +1,9 @@
 The purpose of Aberrant detection methods within this script is to isolate bivalents which would produce high error measurements.
 
-Minimum Eigenvalue
+###Minimum Eigenvalue
 
-Area Method
+###Area Method
 
-Centromere Method
+###Centromere Method
 
-User input
+###User input
